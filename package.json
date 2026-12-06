@@ -40,7 +40,7 @@
     "cesium": "^1.124.0",
     "egm96-universal": "^1.1.1",
     "mgrs": "^2.1.0",
-    "pbf": "^5.1.2",
+    "pbf": "^5.2.1",
     "satellite.js": "^6.0.2",
     "vite": "^6.4.6",
     "vite-plugin-cesium": "^1.2.23",
