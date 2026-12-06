@@ -29,3 +29,7 @@ COWORK*.md
 PRD.md
 NOTES.md
 TODO.md
+
+# Keys / certs (security sweep)
+*.pem
+*.key
